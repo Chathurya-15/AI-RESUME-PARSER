@@ -1,0 +1,22 @@
+# ─────────────────────────────────────────────
+# AI Resume Parser — Python Dependencies
+# ─────────────────────────────────────────────
+# Install with:  pip install -r requirements.txt
+
+# Web framework
+streamlit>=1.32.0
+
+# PDF extraction (primary engine)
+pdfplumber>=0.10.0
+
+# PDF extraction (fallback engine)
+PyPDF2>=3.0.0
+
+# NLP — Named Entity Recognition
+spacy>=3.7.0
+
+# spaCy English model is downloaded separately (see README).
+# Run: python -m spacy download en_core_web_sm
+
+# Numerical computing (spaCy dependency, pinned for stability)
+numpy>=1.24.0
